@@ -284,3 +284,5 @@ write memory
 * Cisco Content Hub - Basic IP Routing. (n.d.). Content.cisco.com. Retrieved November 29, 2023, from https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/content/en/us/td/docs/ios-xml/ios/iproute_pi/configuration/15-mt/iri-15-mt-book/iri-iprouting.html.xml
 * rfc791. (n.d.). Datatracker.ietf.org. https://datatracker.ietf.org/doc/html/rfc791
 * Educative Answers - Trusted Answers to Developer Questions. (n.d.). Educative. Retrieved November 29, 2023, from https://www.educative.io/answers/what-is-trunking-in-networking
+
+Author: Vivian Speijer

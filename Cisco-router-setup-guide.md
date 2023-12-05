@@ -1,4 +1,3 @@
-# Cisco router setup
 A guide on how to setup a Cisco Router for a small local space; including an office, internet of things, and guest network; over a trunk cable.
 
 This guide expects you to have the absolute basics in Networking down. For helpful links, check the table of contents. 
